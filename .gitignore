@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.venv/
+.env
+
+# Ignore results/output files
+results/
+
+# Python cache
+*.egg-info/
+dist/
+build/
+

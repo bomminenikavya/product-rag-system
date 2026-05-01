@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Nutella",
+    "description": "Chocolate hazelnut spread",
+    "ingredients": [
+      "sugar",
+      "hazelnuts",
+      "cocoa"
+    ],
+    "nutrition": "High sugar content"
+  },
+  {
+    "name": "Whole Milk",
+    "description": "Rich dairy product",
+    "ingredients": [
+      "milk"
+    ],
+    "nutrition": "High calcium and protein"
+  },
+  {
+    "name": "Whole Wheat Bread",
+    "description": "Bread made from whole grains",
+    "ingredients": [
+      "wheat",
+      "fiber"
+    ],
+    "nutrition": "High fiber"
+  },
+  {
+    "name": "Pringles",
+    "description": "Stackable potato chips",
+    "ingredients": [
+      "potatoes",
+      "oil",
+      "salt"
+    ],
+    "nutrition": "High sodium"
+  },
+  {
+    "name": "Detergent",
+    "description": "Used for cleaning clothes",
+    "ingredients": [
+      "surfactants",
+      "enzymes"
+    ],
+    "nutrition": "Not applicable"
+  }
+]
